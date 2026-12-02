@@ -1,0 +1,42 @@
+/tmp/signtalk-convert-py312/lib/python3.12/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796204385.337193       3 task_runner.cc:85] GPU suport is not available: INTERNAL: ; RET_CHECK failure (mediapipe/gpu/gl_context_egl.cc:84) egl_initializedUnable to initialize EGL
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796204385.439239      42 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204385.440033      49 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204385.495299      42 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204385.496608      49 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204385.571146      42 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+A {'label': 'A', 'confidence': 0.9992697834968567} {'label': 'A', 'confidence': 0.9992184638977051} 0.02804100513458252
+B {'label': 'B', 'confidence': 0.9967702627182007} {'label': 'B', 'confidence': 0.9990648627281189} 0.01398998498916626
+C {'label': 'C', 'confidence': 0.6960224509239197} {'label': 'O', 'confidence': 0.985059380531311} 0.04390496015548706
+D {'label': 'O', 'confidence': 0.9859372973442078} {'label': 'O', 'confidence': 0.9947628378868103} 0.025663018226623535
+E {'label': 'O', 'confidence': 0.5288980007171631} {'label': 'S', 'confidence': 0.4376806914806366} 0.010551005601882935
+F {'label': 'F', 'confidence': 0.9999998807907104} {'label': 'F', 'confidence': 0.9999998807907104} 0.019791990518569946
+G {'label': 'A', 'confidence': 0.9842885732650757} {'label': 'A', 'confidence': 0.9673434495925903} 0.011595994234085083
+H {'label': 'C', 'confidence': 0.7575523853302002} {'label': 'L', 'confidence': 0.9087358713150024} 0.05451101064682007
+I {'label': 'I', 'confidence': 0.9999814033508301} {'label': 'I', 'confidence': 0.9999836683273315} 0.00569501519203186
+J {'label': 'J', 'confidence': 1.0} {'label': 'J', 'confidence': 1.0} 0.061460018157958984
+K {'label': 'R', 'confidence': 0.9907172322273254} {'label': 'R', 'confidence': 0.994236171245575} 0.022079050540924072
+L {'label': 'L', 'confidence': 0.9999401569366455} {'label': 'L', 'confidence': 0.9999746084213257} 0.016220003366470337
+M {'label': 'S', 'confidence': 0.9785449504852295} {'label': 'S', 'confidence': 0.9843178987503052} 0.03718900680541992
+N {'label': 'A', 'confidence': 0.995185911655426} {'label': 'A', 'confidence': 0.9934095144271851} 0.018442988395690918
+O {'label': 'E', 'confidence': 0.5896704196929932} {'label': 'E', 'confidence': 0.7031971216201782} 0.013985991477966309
+P {'label': 'N', 'confidence': 0.999600350856781} {'label': 'N', 'confidence': 0.999874472618103} 0.06574000418186188
+Q {'label': 'N', 'confidence': 0.9999397993087769} {'label': 'N', 'confidence': 0.9999381303787231} 0.04321199655532837
+R {'label': 'R', 'confidence': 0.9999994039535522} {'label': 'R', 'confidence': 0.9999996423721313} 0.018117010593414307
+S {'label': 'A', 'confidence': 0.999428927898407} {'label': 'A', 'confidence': 0.9996494054794312} 0.025438010692596436
+Space {'label': 'Space', 'confidence': 1.0} {'label': 'Space', 'confidence': 1.0} 0.030447006225585938
+T {'label': 'A', 'confidence': 0.7747063040733337} {'label': 'A', 'confidence': 0.8453706502914429} 0.014963001012802124
+U {'label': 'R', 'confidence': 0.9204334616661072} {'label': 'R', 'confidence': 0.9080823063850403} 0.017021000385284424
+V {'label': 'V', 'confidence': 0.9899191856384277} {'label': 'V', 'confidence': 0.9874870777130127} 0.010124027729034424
+W {'label': 'W', 'confidence': 1.0} {'label': 'W', 'confidence': 1.0} 0.01772099733352661
+X {'label': 'X', 'confidence': 0.9940457344055176} {'label': 'X', 'confidence': 0.9996787309646606} 0.026974007487297058
+Y {'label': 'Y', 'confidence': 0.9996590614318848} {'label': 'Y', 'confidence': 0.9997007846832275} 0.008679986000061035
+Z {'label': 'Z', 'confidence': 0.9999998807907104} {'label': 'Z', 'confidence': 0.9999996423721313} 0.05090099573135376

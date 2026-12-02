@@ -1,0 +1,159 @@
+2026-12-02 14:44:53.764219: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 14:44:53.829526: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796204696.870740      34 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204696.905975      34 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204696.934645      35 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+W0000 00:00:1796204698.433977      55 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204698.468042      55 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+{
+  "reference_images": 27,
+  "no_hand_samples": 1,
+  "rows": [
+    {
+      "asset": "Letters/A.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/B.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/C.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/D.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/E.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/F.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/G.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/H.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/I.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/J.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/K.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/L.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/M.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/N.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/O.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/P.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Q.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/R.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/S.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Space.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/T.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/U.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/V.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/W.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/X.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Y.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Z.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "black_no_hand",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": false
+    }
+  ],
+  "max_coordinate_difference": 0.0,
+  "result": "passed",
+  "limitation": "Python CPU graph parity, not proof of Android JNI or camera behavior."
+}

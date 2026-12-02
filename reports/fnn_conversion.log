@@ -1,0 +1,64 @@
+Saved artifact at '/tmp/tmp_dek9jji'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 42), dtype=tf.float32, name='input_layer')
+Output Type:
+  TensorSpec(shape=(None, 27), dtype=tf.float32, name=None)
+Captures:
+  137640255230544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255231888: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255234000: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255233616: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255232272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255232464: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255232080: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255233808: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255236880: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255237072: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255236304: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255235728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255236112: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255236496: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255237264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  137640255238608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796204298.460366       3 tf_tfl_flatbuffer_helpers.cc:365] Ignored output_format.
+W0000 00:00:1796204298.460455       3 tf_tfl_flatbuffer_helpers.cc:368] Ignored drop_control_dependency.
+I0000 00:00:1796204298.479854       3 mlir_graph_optimization_pass.cc:425] MLIR V1 optimization pass is not enabled
+/tmp/signtalk-convert-py312/lib/python3.12/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796204298.948701      59 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204298.993470      59 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204299.049772      59 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "source_sha256": "0d6e35d203d74953b759845fddba8845a571694ebb6b57e5df8c21730cb23320",
+  "tflite_sha256": "c62717f5b4cc497b1eb88b6e48d096a6349f0330283a08c9a5dc9e93838fcd67",
+  "tflite_bytes": 218296,
+  "tensorflow": "2.19.1",
+  "keras": "3.12.0",
+  "mediapipe": "0.10.21",
+  "input": [
+    1,
+    42
+  ],
+  "output": [
+    1,
+    27
+  ],
+  "dtype": "float32",
+  "quantized": false,
+  "retrained": false,
+  "parity_vectors": 1053,
+  "real_landmark_vectors": 27,
+  "max_absolute_error": 4.738569259643555e-06,
+  "mean_absolute_error": 1.96278744368783e-08,
+  "argmax_agreement": 1053,
+  "limitations": "Reference images are not held-out data. Synthetic parity vectors test conversion, not recognition. Android and live camera not tested."
+}

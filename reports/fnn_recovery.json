@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "source": "<user-home>/Desktop/TypeScript Example/Models/sign_model.keras",
+      "recovered": "<project>/FNN/sign_model.keras",
+      "bytes": 708202,
+      "sha256": "0d6e35d203d74953b759845fddba8845a571694ebb6b57e5df8c21730cb23320"
+    },
+    {
+      "source": "<user-home>/Desktop/TypeScript Example/Models/label_encoder.pkl",
+      "recovered": "<project>/FNN/label_encoder.pkl",
+      "bytes": 354,
+      "sha256": "eb619542e7122785b2f7849140793b0c727ea36988ebbdd42b2887aa905fa2cf"
+    }
+  ],
+  "input_shape": [
+    null,
+    42
+  ],
+  "output_shape": [
+    null,
+    27
+  ],
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "Space",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "space_index": 19,
+  "nothing_class": false,
+  "keras_version": "3.12.0",
+  "saved_at": "2026-04-11@13:52:17",
+  "optimizer_iterations": 5796,
+  "inspection": "Static Keras JSON and HDF5 inspection; pickle opcodes inspected without unpickling. No model inference or conversion performed.",
+  "status": "Converted and integrated; see FNN_INTEGRATION.md. Physical-device acceptance pending.",
+  "preprocessing_confirmation": "User confirmed direct use of extracted x/y coordinates; no extra normalization."
+}

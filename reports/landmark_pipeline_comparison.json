@@ -1,0 +1,524 @@
+{
+  "mediapipe_python": "0.10.21",
+  "task_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "task_source": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+  "rows": [
+    {
+      "asset": "Letters/A.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "A",
+        "confidence": 0.9992697834968567
+      },
+      "tasks_prediction": {
+        "label": "A",
+        "confidence": 0.9992184638977051
+      },
+      "max_coordinate_difference": 0.02804100513458252
+    },
+    {
+      "asset": "Letters/B.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "B",
+        "confidence": 0.9967702627182007
+      },
+      "tasks_prediction": {
+        "label": "B",
+        "confidence": 0.9990648627281189
+      },
+      "max_coordinate_difference": 0.01398998498916626
+    },
+    {
+      "asset": "Letters/C.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "C",
+        "confidence": 0.6960224509239197
+      },
+      "tasks_prediction": {
+        "label": "O",
+        "confidence": 0.985059380531311
+      },
+      "max_coordinate_difference": 0.04390496015548706
+    },
+    {
+      "asset": "Letters/D.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "O",
+        "confidence": 0.9859372973442078
+      },
+      "tasks_prediction": {
+        "label": "O",
+        "confidence": 0.9947628378868103
+      },
+      "max_coordinate_difference": 0.025663018226623535
+    },
+    {
+      "asset": "Letters/E.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "O",
+        "confidence": 0.5288980007171631
+      },
+      "tasks_prediction": {
+        "label": "S",
+        "confidence": 0.4376806914806366
+      },
+      "max_coordinate_difference": 0.010551005601882935
+    },
+    {
+      "asset": "Letters/F.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "F",
+        "confidence": 0.9999998807907104
+      },
+      "tasks_prediction": {
+        "label": "F",
+        "confidence": 0.9999998807907104
+      },
+      "max_coordinate_difference": 0.019791990518569946
+    },
+    {
+      "asset": "Letters/G.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "A",
+        "confidence": 0.9842885732650757
+      },
+      "tasks_prediction": {
+        "label": "A",
+        "confidence": 0.9673434495925903
+      },
+      "max_coordinate_difference": 0.011595994234085083
+    },
+    {
+      "asset": "Letters/H.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "C",
+        "confidence": 0.7575523853302002
+      },
+      "tasks_prediction": {
+        "label": "L",
+        "confidence": 0.9087358713150024
+      },
+      "max_coordinate_difference": 0.05451101064682007
+    },
+    {
+      "asset": "Letters/I.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "I",
+        "confidence": 0.9999814033508301
+      },
+      "tasks_prediction": {
+        "label": "I",
+        "confidence": 0.9999836683273315
+      },
+      "max_coordinate_difference": 0.00569501519203186
+    },
+    {
+      "asset": "Letters/J.png",
+      "dimensions": [
+        400,
+        400,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "J",
+        "confidence": 1.0
+      },
+      "tasks_prediction": {
+        "label": "J",
+        "confidence": 1.0
+      },
+      "max_coordinate_difference": 0.061460018157958984
+    },
+    {
+      "asset": "Letters/K.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "R",
+        "confidence": 0.9907172322273254
+      },
+      "tasks_prediction": {
+        "label": "R",
+        "confidence": 0.994236171245575
+      },
+      "max_coordinate_difference": 0.022079050540924072
+    },
+    {
+      "asset": "Letters/L.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "L",
+        "confidence": 0.9999401569366455
+      },
+      "tasks_prediction": {
+        "label": "L",
+        "confidence": 0.9999746084213257
+      },
+      "max_coordinate_difference": 0.016220003366470337
+    },
+    {
+      "asset": "Letters/M.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "S",
+        "confidence": 0.9785449504852295
+      },
+      "tasks_prediction": {
+        "label": "S",
+        "confidence": 0.9843178987503052
+      },
+      "max_coordinate_difference": 0.03718900680541992
+    },
+    {
+      "asset": "Letters/N.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "A",
+        "confidence": 0.995185911655426
+      },
+      "tasks_prediction": {
+        "label": "A",
+        "confidence": 0.9934095144271851
+      },
+      "max_coordinate_difference": 0.018442988395690918
+    },
+    {
+      "asset": "Letters/O.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "E",
+        "confidence": 0.5896704196929932
+      },
+      "tasks_prediction": {
+        "label": "E",
+        "confidence": 0.7031971216201782
+      },
+      "max_coordinate_difference": 0.013985991477966309
+    },
+    {
+      "asset": "Letters/P.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "N",
+        "confidence": 0.999600350856781
+      },
+      "tasks_prediction": {
+        "label": "N",
+        "confidence": 0.999874472618103
+      },
+      "max_coordinate_difference": 0.06574000418186188
+    },
+    {
+      "asset": "Letters/Q.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "N",
+        "confidence": 0.9999397993087769
+      },
+      "tasks_prediction": {
+        "label": "N",
+        "confidence": 0.9999381303787231
+      },
+      "max_coordinate_difference": 0.04321199655532837
+    },
+    {
+      "asset": "Letters/R.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "R",
+        "confidence": 0.9999994039535522
+      },
+      "tasks_prediction": {
+        "label": "R",
+        "confidence": 0.9999996423721313
+      },
+      "max_coordinate_difference": 0.018117010593414307
+    },
+    {
+      "asset": "Letters/S.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "A",
+        "confidence": 0.999428927898407
+      },
+      "tasks_prediction": {
+        "label": "A",
+        "confidence": 0.9996494054794312
+      },
+      "max_coordinate_difference": 0.025438010692596436
+    },
+    {
+      "asset": "Letters/Space.png",
+      "dimensions": [
+        400,
+        400,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "Space",
+        "confidence": 1.0
+      },
+      "tasks_prediction": {
+        "label": "Space",
+        "confidence": 1.0
+      },
+      "max_coordinate_difference": 0.030447006225585938
+    },
+    {
+      "asset": "Letters/T.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "A",
+        "confidence": 0.7747063040733337
+      },
+      "tasks_prediction": {
+        "label": "A",
+        "confidence": 0.8453706502914429
+      },
+      "max_coordinate_difference": 0.014963001012802124
+    },
+    {
+      "asset": "Letters/U.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "R",
+        "confidence": 0.9204334616661072
+      },
+      "tasks_prediction": {
+        "label": "R",
+        "confidence": 0.9080823063850403
+      },
+      "max_coordinate_difference": 0.017021000385284424
+    },
+    {
+      "asset": "Letters/V.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "V",
+        "confidence": 0.9899191856384277
+      },
+      "tasks_prediction": {
+        "label": "V",
+        "confidence": 0.9874870777130127
+      },
+      "max_coordinate_difference": 0.010124027729034424
+    },
+    {
+      "asset": "Letters/W.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "W",
+        "confidence": 1.0
+      },
+      "tasks_prediction": {
+        "label": "W",
+        "confidence": 1.0
+      },
+      "max_coordinate_difference": 0.01772099733352661
+    },
+    {
+      "asset": "Letters/X.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "X",
+        "confidence": 0.9940457344055176
+      },
+      "tasks_prediction": {
+        "label": "X",
+        "confidence": 0.9996787309646606
+      },
+      "max_coordinate_difference": 0.026974007487297058
+    },
+    {
+      "asset": "Letters/Y.png",
+      "dimensions": [
+        192,
+        192,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "Y",
+        "confidence": 0.9996590614318848
+      },
+      "tasks_prediction": {
+        "label": "Y",
+        "confidence": 0.9997007846832275
+      },
+      "max_coordinate_difference": 0.008679986000061035
+    },
+    {
+      "asset": "Letters/Z.png",
+      "dimensions": [
+        400,
+        400,
+        3
+      ],
+      "legacy_hand": true,
+      "tasks_hand": true,
+      "legacy_prediction": {
+        "label": "Z",
+        "confidence": 0.9999998807907104
+      },
+      "tasks_prediction": {
+        "label": "Z",
+        "confidence": 0.9999996423721313
+      },
+      "max_coordinate_difference": 0.05090099573135376
+    }
+  ],
+  "limitations": "CPU Python comparison only. Tasks and legacy graphs are not identical. Android native results and live camera performance still require device validation.",
+  "selected_for_app": false,
+  "candidate_dependency": "com.google.mediapipe:tasks-vision:0.10.21",
+  "decision": "Rejected because it changes landmarks and three reference predictions. App uses exported legacy CPU graph instead."
+}

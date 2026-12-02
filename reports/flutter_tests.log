@@ -1,0 +1,31 @@
+00:00 +0: loading <project>/mobile/test/model_switch_test.dart
+00:00 +0: <project>/mobile/test/model_switch_test.dart: switch waits for loading, preserves text, and closes replaced workers
+00:00 +1: <project>/mobile/test/model_switch_test.dart: failed switch preserves current worker and selected model
+00:00 +2: <project>/mobile/test/model_switch_test.dart: backgrounding during loading discards the late worker
+00:00 +3: <project>/mobile/test/recognition_test.dart: Gesture-driven text a long held letter and a long held Space emit only once
+00:00 +4: <project>/mobile/test/recognition_test.dart: Gesture-driven text HELLO WORLD requires a release for the second L
+00:00 +5: <project>/mobile/test/recognition_test.dart: Gesture-driven text detector absence permits repeated letters but never creates spaces
+00:00 +6: <project>/mobile/test/recognition_test.dart: Gesture-driven text low-confidence flicker cannot release a letter or insert a space
+00:00 +7: <project>/mobile/test/recognition_test.dart: Gesture-driven text brief high-confidence transition cannot add an accidental letter
+00:00 +8: <project>/mobile/test/recognition_test.dart: Gesture-driven text confidence without class separation is not accepted
+00:00 +9: <project>/mobile/test/recognition_test.dart: Gesture-driven text a pause does not produce a space or duplicate the held letter
+00:00 +10: <project>/mobile/test/recognition_test.dart: Gesture-driven text sparse samples cannot accumulate stability across long gaps
+00:00 +11: <project>/mobile/test/recognition_test.dart: Gesture-driven text stable no-sign release re-arms same letter without inserting text
+00:00 +12: <project>/mobile/test/recognition_test.dart: Gesture-driven text clear and lifecycle interruption do not re-emit a held sign
+00:00 +13: <project>/mobile/test/recognition_test.dart: Gesture-driven text text ignores leading, repeated spaces, and unknown labels
+00:00 +14: <project>/mobile/test/recognition_test.dart: probability decoding preserves label order and rejects malformed output
+00:00 +15: <project>/mobile/test/recognition_test.dart: Camera preprocessing RGB channel order, normalization, and padded row strides
+00:00 +16: <project>/mobile/test/recognition_test.dart: Camera preprocessing 90-degree orientation and mirroring
+00:00 +17: <project>/mobile/test/recognition_test.dart: Camera preprocessing 180 and 270 degree sensor orientations
+00:00 +18: <project>/mobile/test/recognition_test.dart: Camera preprocessing bilinear resize averages actual image colors
+00:00 +19: <project>/mobile/test/recognition_test.dart: Camera preprocessing YUV420 and NV21 give black and white with correct chroma strides
+00:00 +20: <project>/mobile/test/recognition_test.dart: Camera preprocessing portrait frame crops the center square
+00:00 +21: <project>/mobile/test/recognition_test.dart: Camera preprocessing unsupported frames fail explicitly
+00:00 +22: <project>/mobile/test/screens_test.dart: (setUpAll)
+00:00 +22: <project>/mobile/test/screens_test.dart: home, settings, and alphabet fit a 360.0-wide phone
+00:03 +23: <project>/mobile/test/screens_test.dart: home, settings, and alphabet fit a 320.0-wide phone
+00:04 +24: <project>/mobile/test/screens_test.dart: paused interpreter shows both models without manual Space control
+00:05 +25: <project>/mobile/test/screens_test.dart: layouts remain usable with enlarged text
+00:06 +26: <project>/mobile/test/screens_test.dart: render reconstructed screens for manual screenshot review
+00:10 +27: <project>/mobile/test/screens_test.dart: (tearDownAll)
+00:10 +27: All tests passed!

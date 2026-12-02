@@ -1,0 +1,189 @@
+{
+  "source_sha256": "0d6e35d203d74953b759845fddba8845a571694ebb6b57e5df8c21730cb23320",
+  "tflite_sha256": "c62717f5b4cc497b1eb88b6e48d096a6349f0330283a08c9a5dc9e93838fcd67",
+  "tflite_bytes": 218296,
+  "tensorflow": "2.19.1",
+  "keras": "3.12.0",
+  "mediapipe": "0.10.21",
+  "input": [
+    1,
+    42
+  ],
+  "output": [
+    1,
+    27
+  ],
+  "dtype": "float32",
+  "quantized": false,
+  "retrained": false,
+  "parity_vectors": 1053,
+  "real_landmark_vectors": 27,
+  "max_absolute_error": 4.738569259643555e-06,
+  "mean_absolute_error": 1.96278744368783e-08,
+  "argmax_agreement": 1053,
+  "reference_diagnostics": [
+    {
+      "asset": "Letters/A.png",
+      "hand_detected": true,
+      "label": "A",
+      "confidence": 0.9992697834968567
+    },
+    {
+      "asset": "Letters/B.png",
+      "hand_detected": true,
+      "label": "B",
+      "confidence": 0.9967702627182007
+    },
+    {
+      "asset": "Letters/C.png",
+      "hand_detected": true,
+      "label": "C",
+      "confidence": 0.6960216164588928
+    },
+    {
+      "asset": "Letters/D.png",
+      "hand_detected": true,
+      "label": "O",
+      "confidence": 0.9859372973442078
+    },
+    {
+      "asset": "Letters/E.png",
+      "hand_detected": true,
+      "label": "O",
+      "confidence": 0.5288999080657959
+    },
+    {
+      "asset": "Letters/F.png",
+      "hand_detected": true,
+      "label": "F",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "asset": "Letters/G.png",
+      "hand_detected": true,
+      "label": "A",
+      "confidence": 0.9842885732650757
+    },
+    {
+      "asset": "Letters/H.png",
+      "hand_detected": true,
+      "label": "C",
+      "confidence": 0.7575545907020569
+    },
+    {
+      "asset": "Letters/I.png",
+      "hand_detected": true,
+      "label": "I",
+      "confidence": 0.9999814033508301
+    },
+    {
+      "asset": "Letters/J.png",
+      "hand_detected": true,
+      "label": "J",
+      "confidence": 1.0
+    },
+    {
+      "asset": "Letters/K.png",
+      "hand_detected": true,
+      "label": "R",
+      "confidence": 0.9907171130180359
+    },
+    {
+      "asset": "Letters/L.png",
+      "hand_detected": true,
+      "label": "L",
+      "confidence": 0.9999401569366455
+    },
+    {
+      "asset": "Letters/M.png",
+      "hand_detected": true,
+      "label": "S",
+      "confidence": 0.978545069694519
+    },
+    {
+      "asset": "Letters/N.png",
+      "hand_detected": true,
+      "label": "A",
+      "confidence": 0.995185911655426
+    },
+    {
+      "asset": "Letters/O.png",
+      "hand_detected": true,
+      "label": "E",
+      "confidence": 0.5896700024604797
+    },
+    {
+      "asset": "Letters/P.png",
+      "hand_detected": true,
+      "label": "N",
+      "confidence": 0.999600350856781
+    },
+    {
+      "asset": "Letters/Q.png",
+      "hand_detected": true,
+      "label": "N",
+      "confidence": 0.9999397993087769
+    },
+    {
+      "asset": "Letters/R.png",
+      "hand_detected": true,
+      "label": "R",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "asset": "Letters/S.png",
+      "hand_detected": true,
+      "label": "A",
+      "confidence": 0.999428927898407
+    },
+    {
+      "asset": "Letters/Space.png",
+      "hand_detected": true,
+      "label": "Space",
+      "confidence": 1.0
+    },
+    {
+      "asset": "Letters/T.png",
+      "hand_detected": true,
+      "label": "A",
+      "confidence": 0.7747066020965576
+    },
+    {
+      "asset": "Letters/U.png",
+      "hand_detected": true,
+      "label": "R",
+      "confidence": 0.9204345941543579
+    },
+    {
+      "asset": "Letters/V.png",
+      "hand_detected": true,
+      "label": "V",
+      "confidence": 0.9899190664291382
+    },
+    {
+      "asset": "Letters/W.png",
+      "hand_detected": true,
+      "label": "W",
+      "confidence": 1.0
+    },
+    {
+      "asset": "Letters/X.png",
+      "hand_detected": true,
+      "label": "X",
+      "confidence": 0.9940457344055176
+    },
+    {
+      "asset": "Letters/Y.png",
+      "hand_detected": true,
+      "label": "Y",
+      "confidence": 0.9996590614318848
+    },
+    {
+      "asset": "Letters/Z.png",
+      "hand_detected": true,
+      "label": "Z",
+      "confidence": 0.9999998807907104
+    }
+  ],
+  "limitations": "Reference images are not held-out data. Synthetic parity vectors test conversion, not recognition. Android and live camera not tested."
+}

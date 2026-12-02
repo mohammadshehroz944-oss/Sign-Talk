@@ -1,0 +1,35 @@
+{
+  "status": "build_succeeded",
+  "artifact": "dist/sign-talk-arm64-debug.apk",
+  "bytes": 100464015,
+  "sha256": "8d5864129b7802f98942ac9dd41d5fff2cbeaa15bd1529335259859687e0e53a",
+  "signature_verification": "passed",
+  "native_abis": [
+    "arm64-v8a"
+  ],
+  "packaged_model_sha256": "522ded722607070c158dff13328a43a93bd2031cbc572498bb93bdd57ea0139a",
+  "original_model_unchanged": true,
+  "required_tflite_c_symbols_present": [
+    "TfLiteModelCreate",
+    "TfLiteInterpreterCreate",
+    "TfLiteInterpreterInvoke",
+    "TfLiteTensorCopyFromBuffer",
+    "TfLiteTensorCopyToBuffer"
+  ],
+  "android_metadata": [
+    "package: name='com.signtalk.sign_talk' versionCode='2001' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "sdkVersion:'26'",
+    "targetSdkVersion:'36'",
+    "uses-permission: name='android.permission.INTERNET'",
+    "uses-permission: name='android.permission.CAMERA'",
+    "uses-permission: name='android.permission.RECORD_AUDIO'",
+    "uses-permission: name='com.signtalk.sign_talk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'",
+    "uses-permission: name='android.permission.ACCESS_NETWORK_STATE'",
+    "launchable-activity: name='com.signtalk.sign_talk.MainActivity'  label='' icon=''",
+    "native-code: 'arm64-v8a'"
+  ],
+  "device_tests": "not_run_no_connected_device",
+  "build_command": "flutter build apk --debug --split-per-abi --target-platform android-arm64",
+  "flutter": "3.50.1",
+  "dart": "3.14.0"
+}

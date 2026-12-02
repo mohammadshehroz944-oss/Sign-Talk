@@ -1,0 +1,149 @@
+{
+  "reference_images": 27,
+  "no_hand_samples": 1,
+  "rows": [
+    {
+      "asset": "Letters/A.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/B.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/C.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/D.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/E.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/F.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/G.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/H.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/I.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/J.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/K.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/L.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/M.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/N.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/O.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/P.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Q.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/R.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/S.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Space.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/T.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/U.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/V.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/W.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/X.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Y.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "Letters/Z.png",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": true
+    },
+    {
+      "asset": "black_no_hand",
+      "max_coordinate_difference": 0.0,
+      "hand_detected": false
+    }
+  ],
+  "max_coordinate_difference": 0.0,
+  "result": "passed",
+  "limitation": "Python CPU graph parity, not proof of Android JNI or camera behavior."
+}

@@ -1,0 +1,25 @@
+name: sign_talk
+description: Reconstruction of Sign Talk using the original trained FNN and alphabet CNN.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  tflite_flutter: ^0.12.1
+  shared_preferences: ^2.5.6
+  flutter_tts: ^4.2.5
+  speech_to_text: ^7.5.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+    - assets/letters/

@@ -1,0 +1,816 @@
+{
+  "source_files": {
+    "CNN/Letters.zip": {
+      "bytes": 1336440,
+      "sha256": "785a71556b80024e87f1df6d768c7b937a46de9ace1e19c459e72ff3e3fb864f"
+    },
+    "CNN/sign-language-classification (1).ipynb": {
+      "bytes": 9167,
+      "sha256": "b6221237a5b5bb40900e43628c0fbde33f8cd71129af628b2b3371269ffd387f"
+    },
+    "CNN/sign-language-classification (2).ipynb": {
+      "bytes": 9167,
+      "sha256": "b6221237a5b5bb40900e43628c0fbde33f8cd71129af628b2b3371269ffd387f"
+    },
+    "CNN/sign_cnn_model.zip": {
+      "bytes": 5153444,
+      "sha256": "1b8db0510c36fc367ecfeebbcf2edc028da98918ce7f5c90e13c43eb468a2823"
+    },
+    "CNN/word_class_indices.json": {
+      "bytes": 72,
+      "sha256": "b6045d58d02cca46953d79f082c789d0b8f4aefbe0a52ba3e0df657424563f24"
+    },
+    "CNN/word_cnn_model.tflite": {
+      "bytes": 5563980,
+      "sha256": "b0dd60e6255840daf0f29e3376fd146f705781020f850118da8db3d55e49c50d"
+    },
+    "FNN/extract_landmarks.py": {
+      "bytes": 2298,
+      "sha256": "e2b66586913b6e192cc326d741bda93b1ec9ee39dc64b78196498c67b301f3e3"
+    },
+    "FNN/predict_live.py": {
+      "bytes": 5557,
+      "sha256": "1b50427fa73a5d993dac0e488486bdcdfc34b6421180ba51efd2344564d53eaf"
+    }
+  },
+  "letter_cnn": {
+    "sha256": "522ded722607070c158dff13328a43a93bd2031cbc572498bb93bdd57ea0139a",
+    "bytes": 5575288,
+    "inputs": [
+      {
+        "name": "serving_default_keras_tensor:0",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "shape_signature": [
+          -1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "StatefulPartitionedCall_1:0",
+        "shape": [
+          1,
+          28
+        ],
+        "shape_signature": [
+          -1,
+          28
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "operators": {
+      "DEQUANTIZE": 24,
+      "CONV_2D": 9,
+      "ADD": 3,
+      "MAX_POOL_2D": 3,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 3,
+      "SOFTMAX": 1
+    },
+    "tensor_types": {
+      "FLOAT32": 45,
+      "FLOAT16": 24,
+      "INT32": 1
+    },
+    "metadata_names": [
+      "min_runtime_version",
+      "reduced_precision_support",
+      "CONVERSION_METADATA"
+    ],
+    "weight_shapes": {
+      "CONV_2D": [
+        [
+          32,
+          3,
+          3,
+          3
+        ],
+        [
+          64,
+          3,
+          3,
+          32
+        ],
+        [
+          64,
+          3,
+          3,
+          64
+        ],
+        [
+          64,
+          3,
+          3,
+          64
+        ],
+        [
+          128,
+          3,
+          3,
+          64
+        ],
+        [
+          128,
+          3,
+          3,
+          128
+        ],
+        [
+          256,
+          3,
+          3,
+          128
+        ],
+        [
+          256,
+          3,
+          3,
+          256
+        ],
+        [
+          512,
+          3,
+          3,
+          256
+        ]
+      ],
+      "FULLY_CONNECTED": [
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          28,
+          256
+        ]
+      ]
+    },
+    "load_and_allocate": "passed",
+    "labels_from_live_script": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "Nothing",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "Space",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "label_binding_status": "Script evidence; not embedded training class metadata",
+    "reference_diagnostics": [
+      {
+        "reference_asset": "Letters/A.png",
+        "RGB": {
+          "argmax": 0,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 107.96609199996965,
+          "predicted_label_using_script_mapping": "A"
+        },
+        "BGR": {
+          "argmax": 0,
+          "score": 0.5700671076774597,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 82.25717300001634,
+          "predicted_label_using_script_mapping": "A"
+        }
+      },
+      {
+        "reference_asset": "Letters/B.png",
+        "RGB": {
+          "argmax": 1,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 82.4038579999069,
+          "predicted_label_using_script_mapping": "B"
+        },
+        "BGR": {
+          "argmax": 1,
+          "score": 0.996459424495697,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 90.8236239999951,
+          "predicted_label_using_script_mapping": "B"
+        }
+      },
+      {
+        "reference_asset": "Letters/C.png",
+        "RGB": {
+          "argmax": 2,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 74.8557020001499,
+          "predicted_label_using_script_mapping": "C"
+        },
+        "BGR": {
+          "argmax": 2,
+          "score": 0.7910107374191284,
+          "sum": 1.0,
+          "invoke_ms": 82.86695699985103,
+          "predicted_label_using_script_mapping": "C"
+        }
+      },
+      {
+        "reference_asset": "Letters/D.png",
+        "RGB": {
+          "argmax": 3,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 86.7203850000351,
+          "predicted_label_using_script_mapping": "D"
+        },
+        "BGR": {
+          "argmax": 10,
+          "score": 0.30429643392562866,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 96.20855800017125,
+          "predicted_label_using_script_mapping": "K"
+        }
+      },
+      {
+        "reference_asset": "Letters/E.png",
+        "RGB": {
+          "argmax": 4,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 97.94628099984948,
+          "predicted_label_using_script_mapping": "E"
+        },
+        "BGR": {
+          "argmax": 21,
+          "score": 0.9068372249603271,
+          "sum": 1.0,
+          "invoke_ms": 82.09940899996582,
+          "predicted_label_using_script_mapping": "T"
+        }
+      },
+      {
+        "reference_asset": "Letters/F.png",
+        "RGB": {
+          "argmax": 5,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 77.73385699988467,
+          "predicted_label_using_script_mapping": "F"
+        },
+        "BGR": {
+          "argmax": 5,
+          "score": 0.9998703002929688,
+          "sum": 1.0,
+          "invoke_ms": 76.69015900000886,
+          "predicted_label_using_script_mapping": "F"
+        }
+      },
+      {
+        "reference_asset": "Letters/G.png",
+        "RGB": {
+          "argmax": 6,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 74.3876960000307,
+          "predicted_label_using_script_mapping": "G"
+        },
+        "BGR": {
+          "argmax": 6,
+          "score": 0.9999463558197021,
+          "sum": 1.0,
+          "invoke_ms": 77.52151200020307,
+          "predicted_label_using_script_mapping": "G"
+        }
+      },
+      {
+        "reference_asset": "Letters/H.png",
+        "RGB": {
+          "argmax": 7,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 80.41584500006138,
+          "predicted_label_using_script_mapping": "H"
+        },
+        "BGR": {
+          "argmax": 26,
+          "score": 0.2460530549287796,
+          "sum": 0.9999998211860657,
+          "invoke_ms": 82.16572300011649,
+          "predicted_label_using_script_mapping": "Y"
+        }
+      },
+      {
+        "reference_asset": "Letters/I.png",
+        "RGB": {
+          "argmax": 8,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 76.38954699996248,
+          "predicted_label_using_script_mapping": "I"
+        },
+        "BGR": {
+          "argmax": 8,
+          "score": 0.9963333606719971,
+          "sum": 1.0,
+          "invoke_ms": 79.33084899991627,
+          "predicted_label_using_script_mapping": "I"
+        }
+      },
+      {
+        "reference_asset": "Letters/J.png",
+        "RGB": {
+          "argmax": 9,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 69.6099790000062,
+          "predicted_label_using_script_mapping": "J"
+        },
+        "BGR": {
+          "argmax": 7,
+          "score": 0.3507131338119507,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 86.02134000011574,
+          "predicted_label_using_script_mapping": "H"
+        }
+      },
+      {
+        "reference_asset": "Letters/K.png",
+        "RGB": {
+          "argmax": 10,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 69.42659400010598,
+          "predicted_label_using_script_mapping": "K"
+        },
+        "BGR": {
+          "argmax": 10,
+          "score": 0.9999498128890991,
+          "sum": 0.9999998807907104,
+          "invoke_ms": 69.73172800007887,
+          "predicted_label_using_script_mapping": "K"
+        }
+      },
+      {
+        "reference_asset": "Letters/L.png",
+        "RGB": {
+          "argmax": 11,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 70.44449799991526,
+          "predicted_label_using_script_mapping": "L"
+        },
+        "BGR": {
+          "argmax": 11,
+          "score": 0.999824583530426,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 70.19577699998081,
+          "predicted_label_using_script_mapping": "L"
+        }
+      },
+      {
+        "reference_asset": "Letters/M.png",
+        "RGB": {
+          "argmax": 12,
+          "score": 0.9999954700469971,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 75.11591899992709,
+          "predicted_label_using_script_mapping": "M"
+        },
+        "BGR": {
+          "argmax": 12,
+          "score": 0.7439705729484558,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 67.43089299993699,
+          "predicted_label_using_script_mapping": "M"
+        }
+      },
+      {
+        "reference_asset": "Letters/N.png",
+        "RGB": {
+          "argmax": 13,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 75.78393400012828,
+          "predicted_label_using_script_mapping": "N"
+        },
+        "BGR": {
+          "argmax": 13,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 80.01750300013555,
+          "predicted_label_using_script_mapping": "N"
+        }
+      },
+      {
+        "reference_asset": "Letters/O.png",
+        "RGB": {
+          "argmax": 15,
+          "score": 0.9999998807907104,
+          "sum": 1.0,
+          "invoke_ms": 82.903781999903,
+          "predicted_label_using_script_mapping": "O"
+        },
+        "BGR": {
+          "argmax": 13,
+          "score": 0.9000750780105591,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 69.26383799986979,
+          "predicted_label_using_script_mapping": "N"
+        }
+      },
+      {
+        "reference_asset": "Letters/P.png",
+        "RGB": {
+          "argmax": 16,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 61.335663999898316,
+          "predicted_label_using_script_mapping": "P"
+        },
+        "BGR": {
+          "argmax": 7,
+          "score": 0.6269978284835815,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 64.72281399987878,
+          "predicted_label_using_script_mapping": "H"
+        }
+      },
+      {
+        "reference_asset": "Letters/Q.png",
+        "RGB": {
+          "argmax": 17,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 78.28217699989182,
+          "predicted_label_using_script_mapping": "Q"
+        },
+        "BGR": {
+          "argmax": 4,
+          "score": 0.41034695506095886,
+          "sum": 1.0,
+          "invoke_ms": 97.26196400015397,
+          "predicted_label_using_script_mapping": "E"
+        }
+      },
+      {
+        "reference_asset": "Letters/R.png",
+        "RGB": {
+          "argmax": 18,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 76.31048799999007,
+          "predicted_label_using_script_mapping": "R"
+        },
+        "BGR": {
+          "argmax": 27,
+          "score": 0.4038243591785431,
+          "sum": 1.0,
+          "invoke_ms": 86.82941600000049,
+          "predicted_label_using_script_mapping": "Z"
+        }
+      },
+      {
+        "reference_asset": "Letters/S.png",
+        "RGB": {
+          "argmax": 19,
+          "score": 0.9997155070304871,
+          "sum": 1.0,
+          "invoke_ms": 84.97167900009117,
+          "predicted_label_using_script_mapping": "S"
+        },
+        "BGR": {
+          "argmax": 13,
+          "score": 0.7550707459449768,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 80.93592299996999,
+          "predicted_label_using_script_mapping": "N"
+        }
+      },
+      {
+        "reference_asset": "Letters/Space.png",
+        "RGB": {
+          "argmax": 20,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 92.27502499993534,
+          "predicted_label_using_script_mapping": "Space"
+        },
+        "BGR": {
+          "argmax": 14,
+          "score": 0.998345136642456,
+          "sum": 0.9999998807907104,
+          "invoke_ms": 114.13872899993294,
+          "predicted_label_using_script_mapping": "Nothing"
+        }
+      },
+      {
+        "reference_asset": "Letters/T.png",
+        "RGB": {
+          "argmax": 21,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 132.61120900006063,
+          "predicted_label_using_script_mapping": "T"
+        },
+        "BGR": {
+          "argmax": 21,
+          "score": 0.9999936819076538,
+          "sum": 1.0,
+          "invoke_ms": 134.50415499983137,
+          "predicted_label_using_script_mapping": "T"
+        }
+      },
+      {
+        "reference_asset": "Letters/U.png",
+        "RGB": {
+          "argmax": 22,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 108.65968799998882,
+          "predicted_label_using_script_mapping": "U"
+        },
+        "BGR": {
+          "argmax": 13,
+          "score": 0.9897897839546204,
+          "sum": 1.0,
+          "invoke_ms": 80.30718000009074,
+          "predicted_label_using_script_mapping": "N"
+        }
+      },
+      {
+        "reference_asset": "Letters/V.png",
+        "RGB": {
+          "argmax": 23,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 85.04174400013653,
+          "predicted_label_using_script_mapping": "V"
+        },
+        "BGR": {
+          "argmax": 23,
+          "score": 0.9977656602859497,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 81.07442300001821,
+          "predicted_label_using_script_mapping": "V"
+        }
+      },
+      {
+        "reference_asset": "Letters/W.png",
+        "RGB": {
+          "argmax": 24,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 85.35784099990451,
+          "predicted_label_using_script_mapping": "W"
+        },
+        "BGR": {
+          "argmax": 24,
+          "score": 0.9932998418807983,
+          "sum": 1.0,
+          "invoke_ms": 76.23664700008703,
+          "predicted_label_using_script_mapping": "W"
+        }
+      },
+      {
+        "reference_asset": "Letters/X.png",
+        "RGB": {
+          "argmax": 25,
+          "score": 0.9999998807907104,
+          "sum": 1.0,
+          "invoke_ms": 85.4716900000767,
+          "predicted_label_using_script_mapping": "X"
+        },
+        "BGR": {
+          "argmax": 21,
+          "score": 0.37188032269477844,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 80.05396299995482,
+          "predicted_label_using_script_mapping": "T"
+        }
+      },
+      {
+        "reference_asset": "Letters/Y.png",
+        "RGB": {
+          "argmax": 26,
+          "score": 1.0,
+          "sum": 1.0,
+          "invoke_ms": 81.0890019999988,
+          "predicted_label_using_script_mapping": "Y"
+        },
+        "BGR": {
+          "argmax": 26,
+          "score": 0.999494194984436,
+          "sum": 0.9999999403953552,
+          "invoke_ms": 75.51799000020765,
+          "predicted_label_using_script_mapping": "Y"
+        }
+      },
+      {
+        "reference_asset": "Letters/Z.png",
+        "RGB": {
+          "argmax": 27,
+          "score": 1.0,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 79.80719800002589,
+          "predicted_label_using_script_mapping": "Z"
+        },
+        "BGR": {
+          "argmax": 4,
+          "score": 0.27427491545677185,
+          "sum": 1.0000001192092896,
+          "invoke_ms": 82.06912100013142,
+          "predicted_label_using_script_mapping": "E"
+        }
+      }
+    ],
+    "diagnostic_limit": "UI reference assets with Pillow bilinear resizing. Not held-out accuracy, not camera validation, not proof of exact TensorFlow resize parity. BGR comparison investigates supplied live script's RGB/BGR discrepancy."
+  },
+  "word_cnn": {
+    "sha256": "b0dd60e6255840daf0f29e3376fd146f705781020f850118da8db3d55e49c50d",
+    "bytes": 5563980,
+    "inputs": [
+      {
+        "name": "serving_default_keras_tensor:0",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "shape_signature": [
+          -1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "StatefulPartitionedCall_1:0",
+        "shape": [
+          1,
+          6
+        ],
+        "shape_signature": [
+          -1,
+          6
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "operators": {
+      "DEQUANTIZE": 24,
+      "CONV_2D": 9,
+      "ADD": 3,
+      "MAX_POOL_2D": 3,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 3,
+      "SOFTMAX": 1
+    },
+    "tensor_types": {
+      "FLOAT32": 45,
+      "FLOAT16": 24,
+      "INT32": 1
+    },
+    "metadata_names": [
+      "min_runtime_version",
+      "reduced_precision_support",
+      "CONVERSION_METADATA"
+    ],
+    "weight_shapes": {
+      "CONV_2D": [
+        [
+          32,
+          3,
+          3,
+          3
+        ],
+        [
+          64,
+          3,
+          3,
+          32
+        ],
+        [
+          64,
+          3,
+          3,
+          64
+        ],
+        [
+          64,
+          3,
+          3,
+          64
+        ],
+        [
+          128,
+          3,
+          3,
+          64
+        ],
+        [
+          128,
+          3,
+          3,
+          128
+        ],
+        [
+          256,
+          3,
+          3,
+          128
+        ],
+        [
+          256,
+          3,
+          3,
+          256
+        ],
+        [
+          512,
+          3,
+          3,
+          256
+        ]
+      ],
+      "FULLY_CONNECTED": [
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          512
+        ],
+        [
+          6,
+          256
+        ]
+      ]
+    },
+    "load_and_allocate": "passed",
+    "class_indices": {
+      "Hello": 0,
+      "Help": 1,
+      "ILikeIt": 2,
+      "Please": 3,
+      "Sorry": 4,
+      "Yes": 5
+    },
+    "invocation_smoke_test": {
+      "argmax": 1,
+      "score": 0.9978686571121216,
+      "sum": 0.9999999403953552,
+      "invoke_ms": 80.75274999987414
+    },
+    "smoke_test_limit": "Letter A UI asset; no word recognition accuracy claim"
+  }
+}

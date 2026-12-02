@@ -1,0 +1,47 @@
+2026-12-02 14:43:13.088216: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 14:43:13.165721: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796204596.050520      32 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796204596.094418      42 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+{
+  "python_mediapipe": "0.10.21",
+  "android_mediapipe": "0.10.20",
+  "graph_sha256": "bb0002d960f1ede5c2a5b5f12c18e2f54c383937068cdcd84d2e93bacab1c9b0",
+  "resources": [
+    {
+      "source": "mediapipe/modules/hand_landmark/hand_landmark_full.tflite",
+      "asset": "legacy_models/hand_landmark_full.tflite",
+      "sha256": "11c272b891e1a99ab034208e23937a8008388cf11ed2a9d776ed3d01d0ba00e3"
+    },
+    {
+      "source": "mediapipe/modules/hand_landmark/hand_landmark_lite.tflite",
+      "asset": "legacy_models/hand_landmark_lite.tflite",
+      "sha256": "048edd3645c9bf7397d19a9f6e3a42957d6e414c9bea6598030a2e9b624156e6"
+    },
+    {
+      "source": "mediapipe/modules/hand_landmark/handedness.txt",
+      "asset": "legacy_models/handedness.txt",
+      "sha256": "3b82f0246870fec456c8632d455a4e1d5648d2836a7a513a271781144f525916"
+    },
+    {
+      "source": "mediapipe/modules/palm_detection/palm_detection_full.tflite",
+      "asset": "legacy_models/palm_detection_full.tflite",
+      "sha256": "1b14e9422c6ad006cde6581a46c8b90dd573c07ab7f3934b5589e7cea3f89a54"
+    },
+    {
+      "source": "mediapipe/modules/palm_detection/palm_detection_lite.tflite",
+      "asset": "legacy_models/palm_detection_lite.tflite",
+      "sha256": "e9a4aaddf90dda56a87235303cf00e4c2d3fb28725f68fd88772997dac905c18"
+    }
+  ],
+  "options": {
+    "static_image_mode": true,
+    "max_num_hands": 1,
+    "model_complexity": 1,
+    "min_detection_confidence": 0.3
+  },
+  "changes": "Only model and label asset paths changed; no graph thresholds, model weights, or feature normalization changed.",
+  "limitations": "Original training MediaPipe version unknown. Android native graph must still be tested on a device."
+}

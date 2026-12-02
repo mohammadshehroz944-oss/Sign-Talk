@@ -1,0 +1,7 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/sign_navy</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/sign_logo</item>
+        <item name="android:windowBackground">@color/sign_navy</item>
+    </style>
+</resources>

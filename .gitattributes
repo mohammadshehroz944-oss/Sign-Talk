@@ -1,0 +1,16 @@
+* text=auto
+*.sh text eol=lf
+/mobile/android/gradlew text eol=lf
+/mobile/android/gradlew.bat text eol=crlf
+# Preserve the user's original resources byte-for-byte, including CRLF scripts.
+/FNN/** -text
+/CNN/** -text
+*.tflite -text
+*.keras -text
+*.h5 -text
+*.pkl -text
+*.png -text
+*.jpeg -text
+*.zip -text
+*.binarypb -text
+*.jar -text
